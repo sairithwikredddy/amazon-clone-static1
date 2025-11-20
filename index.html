@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Amazon Clone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-left">
+        <div class="logo">
+          <span class="logo-main">amazon</span><span class="logo-sub">.clone</span>
+        </div>
+        <div class="location">
+          <span class="small">Deliver to</span>
+          <span class="bold">Your Location</span>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <select class="search-select">
+          <option>All</option>
+          <option>Electronics</option>
+          <option>Mobiles</option>
+          <option>Fashion</option>
+        </select>
+        <input
+          id="search-input"
+          class="search-input"
+          placeholder="Search Amazon Clone"
+        />
+        <button class="search-button" id="search-btn">🔍</button>
+      </div>
+
+      <div class="header-right">
+        <div class="account">
+          <span class="small">Hello, User</span>
+          <span class="bold">Account &amp; Lists</span>
+        </div>
+        <div class="orders">
+          <span class="small">Returns</span>
+          <span class="bold">&amp; Orders</span>
+        </div>
+        <div class="cart" id="cart-icon">
+          <span class="cart-count" id="cart-count">0</span>
+          <span>🛒 Cart</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <main class="layout">
+      <section class="products-section">
+        <h2>Best Sellers</h2>
+        <div class="product-grid" id="product-grid">
+          <!-- Products will be injected by JavaScript -->
+        </div>
+      </section>
+
+      <aside class="cart-sidebar" id="cart-sidebar">
+        <h2>Your Cart</h2>
+        <p id="cart-empty">Your cart is empty.</p>
+        <ul class="cart-list" id="cart-list"></ul>
+        <div class="cart-summary" id="cart-summary" style="display:none;">
+          <p id="cart-subtotal-text"></p>
+          <button class="checkout-btn">Proceed to Buy</button>
+        </div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
